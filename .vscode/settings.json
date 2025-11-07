@@ -20,9 +20,12 @@
         "Creacion",
         "diagnostico",
         "dolencias",
+        "ejecuta",
         "especie",
         "esquema",
+        "esta",
         "Estructura",
+        "existe",
         "Exporta",
         "fecha",
         "Funcion",
@@ -31,7 +34,9 @@
         "importa",
         "Intenta",
         "libreria",
+        "llegar",
         "llena",
+        "logeado",
         "Manejo",
         "Mascota",
         "mascotas",
@@ -48,6 +53,7 @@
         "pueda",
         "puede",
         "raza",
+        "rutas",
         "texto",
         "textos",
         "usando",
@@ -55,6 +61,7 @@
         "usarla",
         "vacunas",
         "valores",
+        "Verifica",
         "versiones"
     ]
 }

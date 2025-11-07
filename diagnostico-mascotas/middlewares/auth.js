@@ -1,6 +1,4 @@
 //Middleware = funcion que se ejecuta Antes de llegar a las rutas
-//Lauti gay
-
 const authMiddleware = (req, res, next) =>
     {
         //Verifica si existe sesion
